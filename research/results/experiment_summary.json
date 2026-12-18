@@ -1,0 +1,68 @@
+{
+    "selected_model": "Random Forest",
+    "development_seed": 42,
+    "independent_seed": 2027,
+    "training_size": 4800,
+    "validation_size": 1200,
+    "holdout_size": 2000,
+    "independent_size": 8000,
+    "validation_results": [
+        {
+            "Model": "Random Forest",
+            "Accuracy": 0.9925,
+            "Precision": 0.987024320816981,
+            "Recall": 0.9947407407407408,
+            "F1 Score": 0.9907994419704725,
+            "False Positive Rate": 0.009333333333333334,
+            "Attack Recall": 0.9955555555555555,
+            "Inference ms/event": 0.05326641665305942,
+            "Training Time (s)": 0.5905017000040971
+        },
+        {
+            "Model": "Extra Trees",
+            "Accuracy": 0.9875,
+            "Precision": 0.9869892127992719,
+            "Recall": 0.9820000000000001,
+            "F1 Score": 0.9843439860206328,
+            "False Positive Rate": 0.008,
+            "Attack Recall": 0.98,
+            "Inference ms/event": 0.06056174999685027,
+            "Training Time (s)": 0.4644845000002533
+        },
+        {
+            "Model": "Histogram Gradient Boosting",
+            "Accuracy": 0.9883333333333333,
+            "Precision": 0.9871537323848404,
+            "Recall": 0.9838518518518519,
+            "F1 Score": 0.9854511250106522,
+            "False Positive Rate": 0.008,
+            "Attack Recall": 0.9822222222222222,
+            "Inference ms/event": 0.02683241667303567,
+            "Training Time (s)": 1.8567288999911398
+        }
+    ],
+    "final_results": [
+        {
+            "Model": "Random Forest",
+            "Dataset": "Holdout",
+            "Accuracy": 0.9855,
+            "Precision": 0.9772996527478236,
+            "Recall": 0.9863555555555555,
+            "F1 Score": 0.9816913680865911,
+            "False Positive Rate": 0.0152,
+            "Attack Recall": 0.988,
+            "Inference ms/event": 0.030917649972252548
+        },
+        {
+            "Model": "Random Forest",
+            "Dataset": "Independent Simulation",
+            "Accuracy": 0.990375,
+            "Precision": 0.9843564117870939,
+            "Recall": 0.9920555555555556,
+            "F1 Score": 0.9881490230677343,
+            "False Positive Rate": 0.011,
+            "Attack Recall": 0.9926666666666667,
+            "Inference ms/event": 0.01172877500357572
+        }
+    ]
+}

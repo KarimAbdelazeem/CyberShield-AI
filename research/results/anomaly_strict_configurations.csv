@@ -1,0 +1,21 @@
+Unknown Attack,Selected,model,known_target_met,rf_threshold,anomaly_threshold,validation_unknown_recall,validation_known_recall,validation_fpr
+brute_force,False,Isolation Forest,False,0.53,1.0,0.7229166666666667,0.9875,0.015
+brute_force,False,LOF,False,0.53,0.999,0.68125,0.9854166666666667,0.015
+brute_force,True,One-Class SVM,False,0.78,0.998,0.8854166666666666,0.9875,0.015
+brute_force,False,Ensemble,False,0.56,0.99,0.70625,0.9854166666666667,0.015
+port_scan,True,Isolation Forest,False,0.5700000000000001,1.0,0.5541666666666667,0.9854166666666667,0.015
+port_scan,False,LOF,False,0.5700000000000001,0.999,0.6416666666666666,0.9833333333333333,0.015
+port_scan,False,One-Class SVM,False,0.7500000000000001,0.998,0.875,0.9833333333333333,0.015
+port_scan,False,Ensemble,False,0.5900000000000001,0.99,0.575,0.9833333333333333,0.015
+malware,False,Isolation Forest,True,0.3,1.0,0.6479166666666666,0.9958333333333333,0.015
+malware,False,LOF,True,0.31,0.998,0.8375,0.99375,0.015
+malware,True,One-Class SVM,True,0.44,0.999,0.8666666666666667,0.99375,0.013
+malware,False,Ensemble,True,0.3,0.99,0.79375,0.99375,0.015
+privilege_escalation,False,Isolation Forest,True,0.39,0.998,0.8458333333333333,0.9979166666666667,0.015
+privilege_escalation,False,LOF,True,0.39,0.998,0.9270833333333334,0.9979166666666667,0.014
+privilege_escalation,True,One-Class SVM,True,0.5900000000000001,0.998,0.9666666666666667,0.9979166666666667,0.014
+privilege_escalation,False,Ensemble,True,0.39,0.99,0.88125,0.9979166666666667,0.014
+data_exfiltration,True,Isolation Forest,False,0.5700000000000001,1.0,0.7041666666666666,0.9854166666666667,0.015
+data_exfiltration,False,LOF,False,0.6100000000000001,0.995,0.6645833333333334,0.9833333333333333,0.015
+data_exfiltration,False,One-Class SVM,False,0.6100000000000001,0.999,0.8270833333333333,0.9833333333333333,0.015
+data_exfiltration,False,Ensemble,False,0.5800000000000001,0.99,0.6687500000000001,0.9854166666666667,0.015

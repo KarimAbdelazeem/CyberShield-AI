@@ -1,0 +1,22 @@
+SOC PLATFORM V2 — FRONTEND UPDATE
+
+Included files:
+  frontend/index.html
+  frontend/app.js
+  frontend/style.css
+
+Installation:
+1. Stop the running project (Ctrl+C in the terminal).
+2. In the project root, make a backup copy of your current frontend folder.
+   Example: frontend_backup
+3. Extract this ZIP into the CyberShield-AI-V2 project root.
+4. If Windows asks whether to replace files, replace the files in frontend.
+5. Start the project again using your existing command:
+   .venv\Scripts\python.exe run.py
+6. Open the dashboard and hard-refresh the browser (Ctrl+F5).
+
+Compatibility note:
+- The existing frontend API base path, API requests, DOM IDs, login flow,
+  simulator event handlers, and backend integration have been retained.
+- No backend, API, database, or AI model files are included or modified.
+- Existing session/theme storage keys are retained for compatibility.

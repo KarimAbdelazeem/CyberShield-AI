@@ -1,0 +1,133 @@
+{
+  "trained_at": "2026-12-18T12:49:20+00:00",
+  "data": "SIMULATED events (data_collection/simulator.py)",
+  "dataset_size": 8000,
+  "train_size": 6000,
+  "test_size": 2000,
+  "class_counts": {
+    "normal": 5000,
+    "brute_force": 600,
+    "port_scan": 600,
+    "malware": 600,
+    "privilege_escalation": 600,
+    "data_exfiltration": 600
+  },
+  "classifier": "RandomForestClassifier(n_estimators=200, class_weight=balanced)",
+  "accuracy": 0.9855,
+  "attack_recall": 0.988,
+  "false_positive_rate": 0.0152,
+  "per_class": {
+    "normal": {
+      "precision": 0.9927,
+      "recall": 0.9848,
+      "f1-score": 0.9888,
+      "support": 1250
+    },
+    "brute_force": {
+      "precision": 1.0,
+      "recall": 0.9867,
+      "f1-score": 0.9933,
+      "support": 150
+    },
+    "port_scan": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 150
+    },
+    "malware": {
+      "precision": 0.943,
+      "recall": 0.9933,
+      "f1-score": 0.9675,
+      "support": 150
+    },
+    "privilege_escalation": {
+      "precision": 0.9346,
+      "recall": 0.9533,
+      "f1-score": 0.9439,
+      "support": 150
+    },
+    "data_exfiltration": {
+      "precision": 0.9934,
+      "recall": 1.0,
+      "f1-score": 0.9967,
+      "support": 150
+    }
+  },
+  "confusion_matrix": {
+    "labels": [
+      "normal",
+      "brute_force",
+      "port_scan",
+      "malware",
+      "privilege_escalation",
+      "data_exfiltration"
+    ],
+    "matrix": [
+      [
+        1231,
+        0,
+        0,
+        9,
+        9,
+        1
+      ],
+      [
+        1,
+        148,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        150,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        149,
+        0,
+        0
+      ],
+      [
+        7,
+        0,
+        0,
+        0,
+        143,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        150
+      ]
+    ]
+  },
+  "anomaly_detector": "IsolationForest(n_estimators=200, contamination=0.02), trained on normal only",
+  "anomaly_evaluation": {
+    "attacks_flagged_rate": 0.5867,
+    "normal_false_alarm_rate": 0.0208
+  },
+  "feature_importance": {
+    "bytes_out_mb": 0.2392,
+    "failed_logins": 0.1811,
+    "distinct_ports": 0.1439,
+    "privilege_change": 0.1194,
+    "connection_count": 0.1063,
+    "distinct_dest_hosts": 0.0983,
+    "suspicious_process": 0.0583,
+    "duration_s": 0.0441,
+    "off_hours": 0.0094
+  }
+}

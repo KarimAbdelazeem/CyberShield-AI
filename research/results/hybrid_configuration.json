@@ -1,0 +1,33 @@
+{
+    "rf_configuration": {
+        "weight": 0.0,
+        "threshold": 0.525,
+        "Accuracy": 0.9916666666666667,
+        "Precision": 0.9824561403508771,
+        "Attack Recall": 0.9955555555555555,
+        "F1 Score": 0.988962472406181,
+        "FPR": 0.010666666666666666,
+        "TP": 448,
+        "TN": 742,
+        "FP": 8,
+        "FN": 2
+    },
+    "hybrid_configuration": {
+        "weight": 0.05,
+        "threshold": 0.54825,
+        "Accuracy": 0.9916666666666667,
+        "Precision": 0.9824561403508771,
+        "Attack Recall": 0.9955555555555555,
+        "F1 Score": 0.988962472406181,
+        "FPR": 0.010666666666666666,
+        "TP": 448,
+        "TN": 742,
+        "FP": 8,
+        "FN": 2
+    },
+    "validation_fpr_limit": 0.015,
+    "test_seeds": [
+        2028,
+        2029
+    ]
+}

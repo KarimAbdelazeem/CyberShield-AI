@@ -1,0 +1,6 @@
+Unknown Attack,rf_threshold,anomaly_threshold,validation_unknown_recall,validation_known_recall,validation_fpr,fallback
+brute_force,0.65,0.99,0.8616666666666666,0.99,0.0144,False
+port_scan,0.6,0.998,0.6766666666666666,0.985,0.0144,False
+malware,0.3,1.0,0.5383333333333333,0.9983333333333333,0.0136,False
+privilege_escalation,0.7,0.99,0.8750000000000001,0.995,0.0136,False
+data_exfiltration,0.65,0.99,0.7716666666666667,0.9916666666666667,0.0144,False
