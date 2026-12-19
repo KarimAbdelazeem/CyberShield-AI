@@ -21,7 +21,7 @@ from fastapi import Depends, FastAPI, HTTPException, Query, Request
 from fastapi.responses import FileResponse, RedirectResponse
 from fastapi.staticfiles import StaticFiles
 
-from ai_detection.detector import load_bundle
+from ai_detection.advanced_detector import load_advanced_bundle as load_bundle
 from backend import auth, service
 from backend.database import init_db
 from backend.schemas import (LoginRequest, NormalizedEvent, ResponseDecision,
