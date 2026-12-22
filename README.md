@@ -1,4 +1,4 @@
-# SENTINEL: AI-Driven Cybersecurity Operations Platform (prototype)
+# AI-Driven Cybersecurity Operations Platform 
 
 (runs entirely in your browser; the first load takes about a minute, see
 [Online version](#online-version-github-pages))
